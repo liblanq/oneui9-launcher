@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">One UI 9 Launcher</string>
+    <string name="accessibility_desc">Optional service to support One UI 9 style overlay panels. Automatically turns off if any glitch or crash is detected.</string>
+</resources>
